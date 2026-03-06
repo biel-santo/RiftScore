@@ -1,0 +1,78 @@
+{
+  "activePlayer": {
+    "summonerName": "SeuNick",
+    "team": "ORDER",
+    "currentGold": 1500,
+    "scores": { "creepScore": 80 },
+    "items": []
+  },
+  "allPlayers": [
+    {
+      "summonerName": "SeuNick",
+      "championName": "Lux",
+      "team": "ORDER",
+      "level": 6,
+      "isDead": false,
+      "summonerSpells": {
+        "summonerSpellOne": { "displayName": "Flash" },
+        "summonerSpellTwo": { "displayName": "Barrier" }
+      }
+    },
+    {
+      "summonerName": "Inimigo1",
+      "championName": "Sion",
+      "team": "CHAOS",
+      "level": 7,
+      "isDead": false,
+      "summonerSpells": {
+        "summonerSpellOne": { "displayName": "Flash" },
+        "summonerSpellTwo": { "displayName": "Ignite" }
+      }
+    },
+    {
+      "summonerName": "Inimigo2",
+      "championName": "Zed",
+      "team": "CHAOS",
+      "level": 7,
+      "isDead": false,
+      "summonerSpells": {
+        "summonerSpellOne": { "displayName": "Flash" },
+        "summonerSpellTwo": { "displayName": "Ignite" }
+      }
+    },
+    {
+      "summonerName": "Inimigo3",
+      "championName": "Yasuo",
+      "team": "CHAOS",
+      "level": 7,
+      "isDead": false,
+      "summonerSpells": {
+        "summonerSpellOne": { "displayName": "Flash" },
+        "summonerSpellTwo": { "displayName": "Ignite" }
+      }
+    },
+    {
+      "summonerName": "Inimigo4",
+      "championName": "Vayne",
+      "team": "CHAOS",
+      "level": 7,
+      "isDead": false,
+      "summonerSpells": {
+        "summonerSpellOne": { "displayName": "Flash" },
+        "summonerSpellTwo": { "displayName": "Ignite" }
+      }
+    },
+    {
+      "summonerName": "Inimigo5",
+      "championName": "Lulu",
+      "team": "CHAOS",
+      "level": 7,
+      "isDead": false,
+      "summonerSpells": {
+        "summonerSpellOne": { "displayName": "Flash" },
+        "summonerSpellTwo": { "displayName": "Ignite" }
+      }
+    }
+  ],
+  "gameData": { "gameTime": 600 }
+}
